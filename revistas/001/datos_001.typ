@@ -1,13 +1,7 @@
 #let informacion_revista = (
 
     artigos : (
-        "/revistas/001/artigo_DECANATO.typ",
-        "/revistas/001/artigo_CARATHEODORY.typ",
-        "/revistas/001/artigo_ALMORZO.typ",
-        "/revistas/001/artigo_SKYRMIONS.typ",
-        "/revistas/001/artigo_ENTREVISTA.typ",
-        "/revistas/001/artigo_IRMAS.typ",
-        "/revistas/001/artigo_XEOCENTRISMO.typ",
+        "/revistas/001/artigo_TENSOR.typ",
     ),
 
     cor_resalte: "ff0000",
